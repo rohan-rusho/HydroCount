@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">HydroCount</string>
+
+    <string-array name="activity_levels">
+        <item>Low (minimal exercise)</item>
+        <item>Moderate (regular exercise)</item>
+        <item>High (intense daily exercise)</item>
+    </string-array>
+
+</resources>
